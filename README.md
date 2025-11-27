@@ -15,7 +15,6 @@ Projet d'apprentissage automatique axé sur les techniques de régression linéa
 - [Ateliers](#ateliers)
 - [Technologies utilisées](#technologies-utilisées)
 - [Résultats](#résultats)
-- [Contributeurs](#contributeurs)
 
 ## 🎯 Vue d'ensemble
 
@@ -210,22 +209,3 @@ Ce projet démontre :
 ✅ La sélection de features basée sur la corrélation  
 ✅ La comparaison de modèles linéaires vs non-linéaires  
 ✅ L'évaluation rigoureuse avec plusieurs métriques  
-
-## 👥 Contributeurs
-
-- [Votre Nom](https://github.com/votre-username)
-
-## 📝 License
-
-Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de détails.
-
-## 🤝 Contributions
-
-Les contributions sont les bienvenues ! N'hésitez pas à :
-- 🐛 Signaler des bugs
-- 💡 Proposer de nouvelles fonctionnalités
-- 🔧 Soumettre des pull requests
-
----
-
-⭐ **N'hésitez pas à mettre une étoile si ce projet vous a été utile !**
