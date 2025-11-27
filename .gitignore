@@ -1,0 +1,33 @@
+# --- Environnement virtuel ---
+venv/
+ENV/
+env/
+.venv/
+
+# --- Fichiers Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- VSCode ---
+.vscode/
+
+# --- Fichiers système ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+
+
+# Si tu veux push les datasets, enlève cette partie ↑
+
+# --- Environnements ---
+*.env
+*.ini
